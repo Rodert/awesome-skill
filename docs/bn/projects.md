@@ -1,6 +1,6 @@
 # চমৎকার AI এজেন্ট স্কিল
 
-> সর্বশেষ হালনাগাদ: **2026-11-21** | মোট স্কিল: **204**
+> সর্বশেষ হালনাগাদ: **2026-11-22** | মোট স্কিল: **205**
 
 Codex, Claude Code, Cursor, OpenCode এবং অন্যান্য AI কোডিং এজেন্টের জন্য পুনর্ব্যবহারযোগ্য স্কিলের নির্বাচিত তালিকা।
 
@@ -20,7 +20,7 @@ Codex, Claude Code, Cursor, OpenCode এবং অন্যান্য AI ক�
 
 ### 1. [superpowers](https://github.com/obra/superpowers)
 
-⭐ **322,940** | 🔤 **Shell** | 📅 **2026-11-21**
+⭐ **323,804** | 🔤 **Shell** | 📅 **2026-11-22**
 
 An agentic skills framework & software development methodology that works.
 
@@ -30,7 +30,7 @@ An agentic skills framework & software development methodology that works.
 
 ### 2. [ECC](https://github.com/affaan-m/ECC)
 
-⭐ **307,919** | 🔤 **JavaScript** | 📅 **2026-11-21**
+⭐ **308,430** | 🔤 **JavaScript** | 📅 **2026-11-22**
 
 The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 
@@ -40,7 +40,7 @@ The agent harness performance optimization system. Skills, instincts, memory, se
 
 ### 3. [ponytail](https://github.com/DietrichGebert/ponytail)
 
-⭐ **195,709** | 🔤 **JavaScript** | 📅 **2026-11-21**
+⭐ **196,430** | 🔤 **JavaScript** | 📅 **2026-11-22**
 
 Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
 
@@ -50,7 +50,7 @@ Makes your AI agent think like the laziest senior dev in the room. The best code
 
 ### 4. [awesome-go](https://github.com/avelino/awesome-go)
 
-⭐ **195,052** | 🔤 **Go** | 📅 **2026-11-21**
+⭐ **195,251** | 🔤 **Go** | 📅 **2026-11-22**
 
 A curated list of awesome Go frameworks, libraries and software
 
@@ -60,7 +60,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### 5. [cc-switch](https://github.com/farion1231/cc-switch)
 
-⭐ **156,060** | 🔤 **Rust** | 📅 **2026-11-21**
+⭐ **156,216** | 🔤 **Rust** | 📅 **2026-11-22**
 
 A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
 
@@ -70,7 +70,7 @@ A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,D
 
 ### 6. [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
 
-⭐ **152,209** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **152,553** | 🔤 **Python** | 📅 **2026-11-22**
 
 An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 
@@ -80,7 +80,7 @@ An AI skill that provides design intelligence for building professional UI/UX ac
 
 ### 7. [graphify](https://github.com/Graphify-Labs/graphify)
 
-⭐ **151,236** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **151,654** | 🔤 **Python** | 📅 **2026-11-22**
 
 Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.
 
@@ -90,7 +90,7 @@ Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryab
 
 ### 8. [free-for-dev](https://github.com/ripienaar/free-for-dev)
 
-⭐ **143,283** | 🔤 **HTML** | 📅 **2026-11-21**
+⭐ **143,345** | 🔤 **HTML** | 📅 **2026-11-22**
 
 A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev
 
@@ -100,25 +100,15 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ### 9. [gstack](https://github.com/garrytan/gstack)
 
-⭐ **142,228** | 🔤 **TypeScript** | 📅 **2026-11-21**
+⭐ **142,292** | 🔤 **TypeScript** | 📅 **2026-11-22**
 
 Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA
 
 ---
 
-### 10. [agent-skills](https://github.com/addyosmani/agent-skills)
+### 10. [taste-skill](https://github.com/Leonxlnx/taste-skill)
 
-⭐ **119,421** | 🔤 **JavaScript** | 📅 **2026-11-21**
-
-Production-grade engineering skills for AI coding agents.
-
-**Tags:** `agent-skills` `antigravity` `claude-code` `codex` `cursor` `skills`
-
----
-
-### 11. [taste-skill](https://github.com/Leonxlnx/taste-skill)
-
-⭐ **119,395** | 🔤 **JavaScript** | 📅 **2026-11-21**
+⭐ **119,782** | 🔤 **JavaScript** | 📅 **2026-11-22**
 
 Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
 
@@ -126,9 +116,19 @@ Agent skills that give coding agents taste: art direction, reference images and 
 
 ---
 
+### 11. [agent-skills](https://github.com/addyosmani/agent-skills)
+
+⭐ **119,610** | 🔤 **JavaScript** | 📅 **2026-11-22**
+
+Production-grade engineering skills for AI coding agents.
+
+**Tags:** `agent-skills` `antigravity` `claude-code` `codex` `cursor` `skills`
+
+---
+
 ### 12. [paperclip](https://github.com/paperclipai/paperclip)
 
-⭐ **115,523** | 🔤 **TypeScript** | 📅 **2026-11-21**
+⭐ **115,692** | 🔤 **TypeScript** | 📅 **2026-11-22**
 
 The open-source app everyone uses to manage agents at work
 
@@ -138,7 +138,7 @@ The open-source app everyone uses to manage agents at work
 
 ### 13. [impeccable](https://github.com/pbakaus/impeccable)
 
-⭐ **114,128** | 🔤 **Rust** | 📅 **2026-11-21**
+⭐ **114,585** | 🔤 **Rust** | 📅 **2026-11-22**
 
 The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 
@@ -148,7 +148,7 @@ The design vocabulary for your coding agent. Steer with polish and bolder, revie
 
 ### 14. [Agent-Reach](https://github.com/Panniantong/Agent-Reach)
 
-⭐ **113,601** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **113,783** | 🔤 **Python** | 📅 **2026-11-22**
 
 Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
 
@@ -158,7 +158,7 @@ Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddi
 
 ### 15. [open-design](https://github.com/nexu-io/open-design)
 
-⭐ **108,716** | 🔤 **TypeScript** | 📅 **2026-11-21**
+⭐ **108,858** | 🔤 **TypeScript** | 📅 **2026-11-22**
 
 The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
 
@@ -178,7 +178,7 @@ The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Cr
 
 ### 17. [archify](https://github.com/tt-a1i/archify)
 
-⭐ **98,379** | 🔤 **JavaScript** | 📅 **2026-11-21**
+⭐ **98,608** | 🔤 **JavaScript** | 📅 **2026-11-22**
 
 Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent skill for Claude Code, Codex, and more.
 
@@ -188,7 +188,7 @@ Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent 
 
 ### 18. [Understand-Anything](https://github.com/Egonex-AI/Understand-Anything)
 
-⭐ **93,463** | 🔤 **TypeScript** | 📅 **2026-11-21**
+⭐ **93,568** | 🔤 **TypeScript** | 📅 **2026-11-22**
 
 Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
 
@@ -198,7 +198,7 @@ Graphs that teach > graphs that impress. Turn any code into an interactive knowl
 
 ### 19. [hyperframes](https://github.com/heygen-com/hyperframes)
 
-⭐ **87,523** | 🔤 **TypeScript** | 📅 **2026-11-21**
+⭐ **87,896** | 🔤 **TypeScript** | 📅 **2026-11-22**
 
 AI video you can actually edit. HyperFrames is a free, open-source AI video editor. Describe any video and get a real project you can change down to the frame.
 
@@ -218,7 +218,7 @@ An open-source long-horizon SuperAgent harness that researches, codes, and creat
 
 ### 21. [career-ops](https://github.com/career-ops-hq/career-ops)
 
-⭐ **83,970** | 🔤 **JavaScript** | 📅 **2026-11-21**
+⭐ **84,075** | 🔤 **JavaScript** | 📅 **2026-11-22**
 
 Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.
 
@@ -228,7 +228,7 @@ Open-source AI job search agent and job finder: scan job boards, score each job 
 
 ### 22. [OpenMontage](https://github.com/OpenMontageInc/OpenMontage)
 
-⭐ **81,973** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **82,156** | 🔤 **Python** | 📅 **2026-11-22**
 
 World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.
 
@@ -238,7 +238,7 @@ World's first open-source, agentic video production system. 12 production pipeli
 
 ### 23. [awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)
 
-⭐ **79,964** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **80,019** | 🔤 **Python** | 📅 **2026-11-22**
 
 A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows
 
@@ -258,7 +258,7 @@ World's first open-source, agentic video production system. 12 production pipeli
 
 ### 25. [strix](https://github.com/usestrix/strix)
 
-⭐ **76,840** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **76,942** | 🔤 **Python** | 📅 **2026-11-22**
 
 Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.
 
@@ -268,7 +268,7 @@ Open-source AI penetration testing tool to find and fix your app’s vulnerabili
 
 ### 26. [security-audit-skill](https://github.com/cloudflare/security-audit-skill)
 
-⭐ **76,352** | 🔤 **JavaScript** | 📅 **2026-11-21**
+⭐ **76,733** | 🔤 **JavaScript** | 📅 **2026-11-22**
 
 A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
 
@@ -276,7 +276,7 @@ A coding-agent skill for multi-phase security audits with independently verified
 
 ### 27. [Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist)
 
-⭐ **74,787** | 🔤 **MDX** | 📅 **2026-11-21**
+⭐ **74,790** | 🔤 **MDX** | 📅 **2026-11-22**
 
 🗂 The essential checklist for modern web development, for humans and AI agents
 
@@ -286,7 +286,7 @@ A coding-agent skill for multi-phase security audits with independently verified
 
 ### 28. [ai-job-search](https://github.com/ai-job-search-dev/ai-job-search)
 
-⭐ **72,852** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **72,949** | 🔤 **Python** | 📅 **2026-11-22**
 
 The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.
 
@@ -294,19 +294,9 @@ The job search that runs on your machine. AI job application framework built on 
 
 ---
 
-### 29. [humanizer](https://github.com/blader/humanizer)
+### 29. [last30days-skill](https://github.com/mvanhorn/last30days-skill)
 
-⭐ **71,711** | 🔤 **Python** | 📅 **2026-11-21**
-
-Agent skill that removes signs of AI-generated writing from text
-
-**Tags:** `agent-skills` `ai-humanizer` `ai-writing` `chatgpt` `claude` `claude-code` `codex` `cursor`
-
----
-
-### 30. [last30days-skill](https://github.com/mvanhorn/last30days-skill)
-
-⭐ **71,524** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **72,074** | 🔤 **Python** | 📅 **2026-11-22**
 
 AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
 
@@ -314,7 +304,27 @@ AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymark
 
 ---
 
-### 31. [career-ops](https://github.com/santifer/career-ops)
+### 30. [humanizer](https://github.com/blader/humanizer)
+
+⭐ **72,024** | 🔤 **Python** | 📅 **2026-11-22**
+
+Agent skill that removes signs of AI-generated writing from text
+
+**Tags:** `agent-skills` `ai-humanizer` `ai-writing` `chatgpt` `claude` `claude-code` `codex` `cursor`
+
+---
+
+### 31. [diagram-design](https://github.com/cathrynlavery/diagram-design)
+
+⭐ **69,850** | 🔤 **HTML** | 📅 **2026-11-22**
+
+Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+
+**Tags:** `agent-skills` `claude-code` `codex` `data-visualization` `diagrams` `drawio` `mermaid` `svg`
+
+---
+
+### 32. [career-ops](https://github.com/santifer/career-ops)
 
 ⭐ **69,629** | 🔤 **JavaScript** | 📅 **2026-09-01**
 
@@ -324,7 +334,7 @@ Open-source AI job search: scan job portals, evaluate listings into a structured
 
 ---
 
-### 32. [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent)
+### 33. [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent)
 
 ⭐ **69,429** | 🔤 **TypeScript** | 📅 **2026-09-26**
 
@@ -334,19 +344,9 @@ OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of gr
 
 ---
 
-### 33. [diagram-design](https://github.com/cathrynlavery/diagram-design)
-
-⭐ **69,363** | 🔤 **HTML** | 📅 **2026-11-21**
-
-Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
-
-**Tags:** `agent-skills` `claude-code` `codex` `data-visualization` `diagrams` `drawio` `mermaid` `svg`
-
----
-
 ### 34. [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
 
-⭐ **69,271** | 🔤 **HTML** | 📅 **2026-11-21**
+⭐ **69,293** | 🔤 **HTML** | 📅 **2026-11-22**
 
 from vibe coding to agentic engineering - practice makes claude perfect
 
@@ -356,7 +356,7 @@ from vibe coding to agentic engineering - practice makes claude perfect
 
 ### 35. [openinterpreter](https://github.com/openinterpreter/openinterpreter)
 
-⭐ **68,923** | 🔤 **Rust** | 📅 **2026-11-21**
+⭐ **68,933** | 🔤 **Rust** | 📅 **2026-11-22**
 
 A coding agent for open models like Kimi K3.1 and GLM 5.3
 
@@ -366,7 +366,7 @@ A coding agent for open models like Kimi K3.1 and GLM 5.3
 
 ### 36. [chinese-independent-developer](https://github.com/1c7/chinese-independent-developer)
 
-⭐ **62,233** | 🔤 **N/A** | 📅 **2026-11-21**
+⭐ **62,248** | 🔤 **N/A** | 📅 **2026-11-22**
 
 👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么
 
@@ -374,19 +374,17 @@ A coding agent for open models like Kimi K3.1 and GLM 5.3
 
 ---
 
-### 37. [i-have-adhd](https://github.com/ayghri/i-have-adhd)
+### 37. [CLI-Anything](https://github.com/HKUDS/CLI-Anything)
 
-⭐ **61,822** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **62,142** | 🔤 **Python** | 📅 **2026-11-22**
 
-A skill to stop your coding agent from burying the answer. ADHD-friendly output.
-
-**Tags:** `adhd` `claude-` `claude-code-plugin` `claude-skills` `developer-tools` `productivity`
+"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
 
 ---
 
 ### 38. [marketingskills](https://github.com/coreyhaines31/marketingskills)
 
-⭐ **61,759** | 🔤 **JavaScript** | 📅 **2026-11-21**
+⭐ **61,905** | 🔤 **JavaScript** | 📅 **2026-11-22**
 
 Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 
@@ -394,11 +392,13 @@ Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics
 
 ---
 
-### 39. [CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+### 39. [i-have-adhd](https://github.com/ayghri/i-have-adhd)
 
-⭐ **61,484** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **61,904** | 🔤 **Python** | 📅 **2026-11-22**
 
-"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
+A skill to stop your coding agent from burying the answer. ADHD-friendly output.
+
+**Tags:** `adhd` `claude-` `claude-code-plugin` `claude-skills` `developer-tools` `productivity`
 
 ---
 
@@ -414,7 +414,7 @@ The job search that runs on your machine. AI job application framework built on 
 
 ### 41. [awesome-rust](https://github.com/rust-unofficial/awesome-rust)
 
-⭐ **60,691** | 🔤 **Rust** | 📅 **2026-11-21**
+⭐ **60,714** | 🔤 **Rust** | 📅 **2026-11-22**
 
 A curated list of Rust code and resources.
 
@@ -422,7 +422,15 @@ A curated list of Rust code and resources.
 
 ---
 
-### 42. [ai-agent-book](https://github.com/bojieli/ai-agent-book)
+### 42. [hallmark](https://github.com/Nutlope/hallmark)
+
+⭐ **59,111** | 🔤 **CSS** | 📅 **2026-11-22**
+
+Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
+
+---
+
+### 43. [ai-agent-book](https://github.com/bojieli/ai-agent-book)
 
 ⭐ **58,941** | 🔤 **Python** | 📅 **2026-11-21**
 
@@ -432,17 +440,9 @@ A curated list of Rust code and resources.
 
 ---
 
-### 43. [hallmark](https://github.com/Nutlope/hallmark)
-
-⭐ **58,675** | 🔤 **CSS** | 📅 **2026-11-21**
-
-Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
-
----
-
 ### 44. [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
 
-⭐ **58,570** | 🔤 **TypeScript** | 📅 **2026-11-21**
+⭐ **58,713** | 🔤 **TypeScript** | 📅 **2026-11-22**
 
 Chrome DevTools for coding agents
 
@@ -452,7 +452,7 @@ Chrome DevTools for coding agents
 
 ### 45. [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code)
 
-⭐ **58,472** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **58,542** | 🔤 **Python** | 📅 **2026-11-22**
 
 A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins
 
@@ -462,7 +462,7 @@ A hand-picked collection of the finest of resources for the most awesome of agen
 
 ### 46. [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)
 
-⭐ **57,953** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **58,041** | 🔤 **Python** | 📅 **2026-11-22**
 
 Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.
 
@@ -472,7 +472,7 @@ Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science,
 
 ### 47. [academic-research-skills](https://github.com/Imbad0202/academic-research-skills)
 
-⭐ **57,903** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **58,007** | 🔤 **Python** | 📅 **2026-11-22**
 
 Academic Research Skills for Claude Code: research → write → review → revise → finalize
 
@@ -482,7 +482,7 @@ Academic Research Skills for Claude Code: research → write → review → revi
 
 ### 48. [nature-skills](https://github.com/Yuan1z0825/nature-skills)
 
-⭐ **54,358** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **54,458** | 🔤 **Python** | 📅 **2026-11-22**
 
 符合nature论文学术表达和科研绘图的Skill
 
@@ -492,7 +492,7 @@ Academic Research Skills for Claude Code: research → write → review → revi
 
 ### 49. [obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
 
-⭐ **53,324** | 🔤 **Shell** | 📅 **2026-11-21**
+⭐ **53,397** | 🔤 **Shell** | 📅 **2026-11-22**
 
 Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
 
@@ -512,7 +512,7 @@ Agent skills for Obsidian. Teach your agent to use Obsidian CLI and open formats
 
 ### 51. [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
 
-⭐ **50,058** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **50,109** | 🔤 **Python** | 📅 **2026-11-22**
 
 3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 
@@ -522,7 +522,7 @@ Agent skills for Obsidian. Teach your agent to use Obsidian CLI and open formats
 
 ### 52. [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)
 
-⭐ **48,949** | 🔤 **C** | 📅 **2026-11-21**
+⭐ **49,005** | 🔤 **C** | 📅 **2026-11-22**
 
 Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.
 
@@ -532,7 +532,7 @@ Local code intelligence for developers and AI agents. Connect code, docs and inf
 
 ### 53. [GitHubDaily](https://github.com/GitHubDaily/GitHubDaily)
 
-⭐ **48,514** | 🔤 **N/A** | 📅 **2026-11-21**
+⭐ **48,521** | 🔤 **N/A** | 📅 **2026-11-22**
 
 坚持分享 GitHub 上高质量、有趣实用的开源技术教程、开发者工具、编程网站、技术资讯。A list cool, interesting projects of GitHub.
 
@@ -550,7 +550,7 @@ GitNexus: The Zero-Server Code Intelligence Engine
 
 ### 55. [claude-plugins-official](https://github.com/anthropics/claude-plugins-official)
 
-⭐ **47,846** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **47,915** | 🔤 **Python** | 📅 **2026-11-22**
 
 Official, Anthropic-managed directory of high quality Claude Code Plugins.
 
@@ -560,7 +560,7 @@ Official, Anthropic-managed directory of high quality Claude Code Plugins.
 
 ### 56. [claude-howto](https://github.com/luongnv89/claude-howto)
 
-⭐ **47,476** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **47,495** | 🔤 **Python** | 📅 **2026-11-22**
 
 A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.
 
@@ -570,7 +570,7 @@ A visual, example-driven guide to Claude Code — from basic concepts to advance
 
 ### 57. [LibreChat](https://github.com/LibreChat-AI/LibreChat)
 
-⭐ **47,370** | 🔤 **TypeScript** | 📅 **2026-11-21**
+⭐ **47,396** | 🔤 **TypeScript** | 📅 **2026-11-22**
 
 Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, OpenAI, Responses API, Azure, Groq, o1, GPT-5, Mistral, OpenRouter, Vertex AI, Gemini, Artifacts, AI model switching, message search, Code Interpreter, langchain, DALL-E-3, OpenAPI Actions, Functions, Secure Multi-User Auth, Presets, open-source for self-hosting. Active
 
@@ -580,7 +580,7 @@ Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, 
 
 ### 58. [reverse-skill](https://github.com/zhaoxuya520/reverse-skill)
 
-⭐ **44,996** | 🔤 **PowerShell** | 📅 **2026-11-21**
+⭐ **45,048** | 🔤 **PowerShell** | 📅 **2026-11-22**
 
 Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 | 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端
 
@@ -608,7 +608,7 @@ Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, 
 
 ### 61. [agno](https://github.com/agno-agi/agno)
 
-⭐ **43,250** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **43,254** | 🔤 **Python** | 📅 **2026-11-22**
 
 The self-managing agent platform
 
@@ -618,7 +618,7 @@ The self-managing agent platform
 
 ### 62. [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode)
 
-⭐ **40,980** | 🔤 **TypeScript** | 📅 **2026-11-21**
+⭐ **40,998** | 🔤 **TypeScript** | 📅 **2026-11-22**
 
 Teams-first Multi-agent orchestration for Claude Code
 
@@ -628,7 +628,7 @@ Teams-first Multi-agent orchestration for Claude Code
 
 ### 63. [Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios)
 
-⭐ **40,411** | 🔤 **Shell** | 📅 **2026-11-21**
+⭐ **40,527** | 🔤 **Shell** | 📅 **2026-11-22**
 
 Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.
 
@@ -648,7 +648,7 @@ Multi-harness agentic plugin marketplace for Claude Code, Codex, Cursor, OpenCod
 
 ### 65. [nuwa-skill](https://github.com/alchaincyf/nuwa-skill)
 
-⭐ **38,710** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **38,763** | 🔤 **Python** | 📅 **2026-11-22**
 
 你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.
 
@@ -658,7 +658,7 @@ Multi-harness agentic plugin marketplace for Claude Code, Codex, Cursor, OpenCod
 
 ### 66. [book-to-skill](https://github.com/virgiliojr94/book-to-skill)
 
-⭐ **38,596** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **38,657** | 🔤 **Python** | 📅 **2026-11-22**
 
 Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work.
 
@@ -668,7 +668,7 @@ Turn any technical book PDF into a Claude Code skill — ready to study, referen
 
 ### 67. [awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills)
 
-⭐ **37,393** | 🔤 **N/A** | 📅 **2026-11-21**
+⭐ **37,423** | 🔤 **N/A** | 📅 **2026-11-22**
 
 A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.
 
@@ -678,7 +678,7 @@ A curated collection of 1000+ agent skills from official dev teams and the commu
 
 ### 68. [awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
 
-⭐ **36,013** | 🔤 **JavaScript** | 📅 **2026-11-21**
+⭐ **36,025** | 🔤 **JavaScript** | 📅 **2026-11-22**
 
 Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。
 
@@ -698,7 +698,7 @@ Clone any website with one command using AI coding agents
 
 ### 70. [context-mode](https://github.com/mksglu/context-mode)
 
-⭐ **34,344** | 🔤 **JavaScript** | 📅 **2026-11-21**
+⭐ **34,370** | 🔤 **JavaScript** | 📅 **2026-11-22**
 
 Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
 
@@ -708,7 +708,7 @@ Free, local plugin that keeps tool output out of your coding agent's context win
 
 ### 71. [claude-code-templates](https://github.com/davila7/claude-code-templates)
 
-⭐ **34,041** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **34,072** | 🔤 **Python** | 📅 **2026-11-22**
 
 Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods
 
@@ -718,7 +718,7 @@ Open-source registry and CLI for Claude Code components: agents, commands, skill
 
 ### 72. [OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)
 
-⭐ **33,486** | 🔤 **C#** | 📅 **2026-11-21**
+⭐ **33,509** | 🔤 **C#** | 📅 **2026-11-22**
 
 OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.
 
@@ -728,7 +728,7 @@ OfficeCLI is the first and best Office suite  purpose-built for AI agents to rea
 
 ### 73. [code-review-graph](https://github.com/tirth8205/code-review-graph)
 
-⭐ **32,890** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **32,898** | 🔤 **Python** | 📅 **2026-11-22**
 
 Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows.
 
@@ -738,7 +738,7 @@ Local-first code intelligence graph for MCP and CLI. Builds a persistent map of 
 
 ### 74. [frontend-slides](https://github.com/zarazhangrui/frontend-slides)
 
-⭐ **32,708** | 🔤 **JavaScript** | 📅 **2026-11-21**
+⭐ **32,737** | 🔤 **JavaScript** | 📅 **2026-11-22**
 
 Create beautiful slides on the web using a coding agent's frontend skills
 
@@ -748,7 +748,7 @@ Create beautiful slides on the web using a coding agent's frontend skills
 
 ### 75. [video-use](https://github.com/browser-use/video-use)
 
-⭐ **31,369** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **31,404** | 🔤 **Python** | 📅 **2026-11-22**
 
 Edit videos with coding agents
 
@@ -756,7 +756,7 @@ Edit videos with coding agents
 
 ### 76. [nanoclaw](https://github.com/nanocoai/nanoclaw)
 
-⭐ **31,132** | 🔤 **TypeScript** | 📅 **2026-11-20**
+⭐ **31,137** | 🔤 **TypeScript** | 📅 **2026-11-22**
 
 Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.
 
@@ -766,7 +766,7 @@ Your own always-on AI assistant: self-hosted, open source, lightweight. Each age
 
 ### 77. [agentmemory](https://github.com/rohitg00/agentmemory)
 
-⭐ **30,505** | 🔤 **TypeScript** | 📅 **2026-11-21**
+⭐ **30,525** | 🔤 **TypeScript** | 📅 **2026-11-22**
 
 #1 Persistent memory for AI coding agents based on real-world benchmarks
 
@@ -774,29 +774,9 @@ Your own always-on AI assistant: self-hosted, open source, lightweight. Each age
 
 ---
 
-### 78. [claude-skills](https://github.com/alirezarezvani/claude-skills)
+### 78. [huashu-design](https://github.com/alchaincyf/huashu-design)
 
-⭐ **30,204** | 🔤 **Python** | 📅 **2026-11-21**
-
-410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.
-
-**Tags:** `agent-plugins` `agent-skills` `agentic-ai` `ai-coding-agent` `anthropic-claude` `claude-ai` `claude-code` `claude-code-plugins`
-
----
-
-### 79. [guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill)
-
-⭐ **30,192** | 🔤 **HTML** | 📅 **2026-11-21**
-
-AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime.
-
-**Tags:** `ai-agent` `claude-code` `codex` `html-deck` `image-generation` `ppt` `presentation` `skill`
-
----
-
-### 80. [huashu-design](https://github.com/alchaincyf/huashu-design)
-
-⭐ **29,969** | 🔤 **HTML** | 📅 **2026-11-21**
+⭐ **30,272** | 🔤 **HTML** | 📅 **2026-11-22**
 
 Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent
 
@@ -804,9 +784,29 @@ Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网�
 
 ---
 
+### 79. [claude-skills](https://github.com/alirezarezvani/claude-skills)
+
+⭐ **30,255** | 🔤 **Python** | 📅 **2026-11-22**
+
+410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.
+
+**Tags:** `agent-plugins` `agent-skills` `agentic-ai` `ai-coding-agent` `anthropic-claude` `claude-ai` `claude-code` `claude-code-plugins`
+
+---
+
+### 80. [guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill)
+
+⭐ **30,232** | 🔤 **HTML** | 📅 **2026-11-22**
+
+AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime.
+
+**Tags:** `ai-agent` `claude-code` `codex` `html-deck` `image-generation` `ppt` `presentation` `skill`
+
+---
+
 ### 81. [repomix](https://github.com/yamadashy/repomix)
 
-⭐ **29,358** | 🔤 **TypeScript** | 📅 **2026-11-21**
+⭐ **29,370** | 🔤 **TypeScript** | 📅 **2026-11-22**
 
 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more.
 
@@ -816,7 +816,7 @@ Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网�
 
 ### 82. [crush](https://github.com/charmbracelet/crush)
 
-⭐ **29,152** | 🔤 **Go** | 📅 **2026-11-21**
+⭐ **29,158** | 🔤 **Go** | 📅 **2026-11-22**
 
 Glamourous agentic coding for all 💘
 
@@ -826,7 +826,7 @@ Glamourous agentic coding for all 💘
 
 ### 83. [skills](https://github.com/openai/skills)
 
-⭐ **28,858** | 🔤 **Python** | 📅 **2026-11-20**
+⭐ **28,880** | 🔤 **Python** | 📅 **2026-11-22**
 
 Skills Catalog for Codex
 
@@ -834,7 +834,7 @@ Skills Catalog for Codex
 
 ### 84. [pm-skills](https://github.com/phuryn/pm-skills)
 
-⭐ **28,201** | 🔤 **N/A** | 📅 **2026-11-20**
+⭐ **28,210** | 🔤 **N/A** | 📅 **2026-11-22**
 
 PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.
 
@@ -844,7 +844,7 @@ PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from disco
 
 ### 85. [planning-with-files](https://github.com/OthmanAdi/planning-with-files)
 
-⭐ **28,161** | 🔤 **Shell** | 📅 **2026-11-21**
+⭐ **28,179** | 🔤 **Shell** | 📅 **2026-11-22**
 
 Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx skills. Codex, Cursor, OpenCode, 60+ agents.
 
@@ -854,7 +854,7 @@ Persistent file-based planning for AI coding agents and long-running tasks. Cras
 
 ### 86. [SkillSpector](https://github.com/NVIDIA/SkillSpector)
 
-⭐ **27,086** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **27,193** | 🔤 **Python** | 📅 **2026-11-22**
 
 Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.
 
@@ -904,7 +904,7 @@ Distilly — Distill how they think into reusable Skills for any Agent or Bot. F
 
 ### 91. [Humanizer-zh](https://github.com/op7418/Humanizer-zh)
 
-⭐ **23,450** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **23,506** | 🔤 **Python** | 📅 **2026-11-22**
 
 Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。
 
@@ -928,7 +928,7 @@ Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成
 
 ### 94. [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)
 
-⭐ **21,840** | 🔤 **TypeScript** | 📅 **2026-11-21**
+⭐ **21,984** | 🔤 **TypeScript** | 📅 **2026-11-22**
 
 AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.
 
@@ -948,7 +948,7 @@ Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering tech
 
 ### 96. [Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)
 
-⭐ **19,535** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **19,558** | 🔤 **Python** | 📅 **2026-11-22**
 
 ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.
 
@@ -958,7 +958,7 @@ ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for au
 
 ### 97. [gsap-skills](https://github.com/greensock/gsap-skills)
 
-⭐ **18,832** | 🔤 **N/A** | 📅 **2026-11-21**
+⭐ **18,878** | 🔤 **N/A** | 📅 **2026-11-22**
 
 Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage.
 
@@ -986,7 +986,7 @@ Rebuild the object in a reference image as a code-only, procedural, quality-gate
 
 ### 100. [awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills)
 
-⭐ **17,376** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **17,383** | 🔤 **Python** | 📅 **2026-11-22**
 
 A curated list of practical Codex skills for automating workflows across the Codex CLI and API.
 
@@ -1006,7 +1006,7 @@ Vibe Coding 从入门到精通教程｜AI 结对编程工作流｜Prompt、Skill
 
 ### 102. [ai-berkshire](https://github.com/xbtlin/ai-berkshire)
 
-⭐ **17,199** | 🔤 **HTML** | 📅 **2026-11-21**
+⭐ **17,208** | 🔤 **HTML** | 📅 **2026-11-22**
 
 AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。| AI-era Berkshire: a value investing research framework built for Claude Code / Codex. 4 masters' methodologies + multi-agent adversarial analysis.
 
@@ -1016,7 +1016,7 @@ AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框�
 
 ### 103. [academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex)
 
-⭐ **14,852** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **14,882** | 🔤 **Python** | 📅 **2026-11-22**
 
 Codex-native Academic Research Skills suite for human-in-the-loop academic research workflows
 
@@ -1026,7 +1026,7 @@ Codex-native Academic Research Skills suite for human-in-the-loop academic resea
 
 ### 104. [OpenCreator](https://github.com/krillinai/OpenCreator)
 
-⭐ **14,449** | 🔤 **TypeScript** | 📅 **2026-11-21**
+⭐ **14,459** | 🔤 **TypeScript** | 📅 **2026-11-22**
 
 Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.
 
@@ -1036,7 +1036,7 @@ Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-s
 
 ### 105. [MiMo-Code](https://github.com/XiaomiMiMo/MiMo-Code)
 
-⭐ **13,796** | 🔤 **TypeScript** | 📅 **2026-11-21**
+⭐ **13,797** | 🔤 **TypeScript** | 📅 **2026-11-21**
 
 MiMo Code: Where Models and Agents Co-Evolve
 
@@ -1046,7 +1046,7 @@ MiMo Code: Where Models and Agents Co-Evolve
 
 ### 106. [ian-xiaohei-illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations)
 
-⭐ **13,307** | 🔤 **N/A** | 📅 **2026-11-21**
+⭐ **13,317** | 🔤 **N/A** | 📅 **2026-11-22**
 
 中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill
 
@@ -1056,7 +1056,7 @@ MiMo Code: Where Models and Agents Co-Evolve
 
 ### 107. [zhangxuefeng-skill](https://github.com/alchaincyf/zhangxuefeng-skill)
 
-⭐ **10,802** | 🔤 **N/A** | 📅 **2026-11-21**
+⭐ **10,811** | 🔤 **N/A** | 📅 **2026-11-22**
 
 张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。
 
@@ -1066,7 +1066,7 @@ MiMo Code: Where Models and Agents Co-Evolve
 
 ### 108. [goutoujunshi](https://github.com/shengjidaguai-china/goutoujunshi)
 
-⭐ **10,043** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **10,099** | 🔤 **Python** | 📅 **2026-11-22**
 
 一个先接住情绪、再分析关系并给出可执行策略的 Codex 恋爱军师，内置心理、法律、社会、人文、哲学、婚姻家庭与性学知识库，支持多元关系。
 
@@ -1096,7 +1096,7 @@ The open source AI research agent.
 
 ### 111. [openbot](https://github.com/nightly-labs/openbot)
 
-⭐ **9,496** | 🔤 **TypeScript** | 📅 **2026-11-21**
+⭐ **9,672** | 🔤 **TypeScript** | 📅 **2026-11-22**
 
 A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.
 
@@ -1104,9 +1104,19 @@ A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, 
 
 ---
 
-### 112. [awesome-data-engineering](https://github.com/igorbarinov/awesome-data-engineering)
+### 112. [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
 
-⭐ **9,281** | 🔤 **N/A** | 📅 **2026-11-20**
+⭐ **9,330** | 🔤 **Python** | 📅 **2026-11-22**
+
+Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+
+**Tags:** `agent-skills` `ai-agents` `audio-processing` `captions` `claude-code` `codex` `coding-agent` `cursor`
+
+---
+
+### 113. [awesome-data-engineering](https://github.com/igorbarinov/awesome-data-engineering)
+
+⭐ **9,282** | 🔤 **N/A** | 📅 **2026-11-21**
 
 A curated list of data engineering tools for software developers
 
@@ -1114,23 +1124,13 @@ A curated list of data engineering tools for software developers
 
 ---
 
-### 113. [Scanners-Box](https://github.com/We5ter/Scanners-Box)
+### 114. [Scanners-Box](https://github.com/We5ter/Scanners-Box)
 
-⭐ **9,221** | 🔤 **N/A** | 📅 **2026-11-20**
+⭐ **9,224** | 🔤 **N/A** | 📅 **2026-11-21**
 
 The Ultimate Open-Source Security Arsenal for Hackers, Enterprises, and AI Agents——面向极客、企业与 AI 智能体的全域开源网络安全工具矩阵
 
 **Tags:** `agent-security-audit` `agent-security-benchmark` `agent-security-red-teaming` `agent-security-tools` `ai` `ai-security` `apk-analysis` `binary-analysis`
-
----
-
-### 114. [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
-
-⭐ **8,932** | 🔤 **Python** | 📅 **2026-11-21**
-
-Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
-
-**Tags:** `agent-skills` `ai-agents` `audio-processing` `captions` `claude-code` `codex` `coding-agent` `cursor`
 
 ---
 
@@ -1146,7 +1146,7 @@ Local video editor for coding agents: 42 FFmpeg tools with a machine-readable co
 
 ### 116. [codex-ppt-skill](https://github.com/ningzimu/codex-ppt-skill)
 
-⭐ **8,071** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **8,084** | 🔤 **Python** | 📅 **2026-11-22**
 
 GPT-Image-2 PPT Generator Skill for Creating Image-Based PowerPoint Presentations in Codex and Other Skill-Compatible Agents
 
@@ -1244,7 +1244,7 @@ CC Workflow Studio
 
 ### 1. [VoiceStudio](https://github.com/debpalash/VoiceStudio)
 
-⭐ **115,512** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **116,012** | 🔤 **Python** | 📅 **2026-11-22**
 
 VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
 
@@ -1254,7 +1254,7 @@ VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice clo
 
 ### 2. [remotion](https://github.com/remotion-dev/remotion)
 
-⭐ **74,606** | 🔤 **TypeScript** | 📅 **2026-11-21**
+⭐ **74,784** | 🔤 **TypeScript** | 📅 **2026-11-22**
 
 🎥      Make videos programmatically with React
 
@@ -1264,7 +1264,7 @@ VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice clo
 
 ### 3. [MediaCrawler](https://github.com/NanmiCoder/MediaCrawler)
 
-⭐ **71,498** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **71,544** | 🔤 **Python** | 📅 **2026-11-22**
 
 小红书笔记 | 评论爬虫、抖音视频 | 评论爬虫、快手视频 | 评论爬虫、B 站视频 ｜ 评论爬虫、微博帖子 ｜ 评论爬虫、百度贴吧帖子 ｜ 百度贴吧评论回复爬虫  | 知乎问答文章｜评论爬虫
 
@@ -1272,7 +1272,7 @@ VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice clo
 
 ### 4. [ant-design-pro](https://github.com/ant-design/ant-design-pro)
 
-⭐ **38,976** | 🔤 **TypeScript** | 📅 **2026-11-20**
+⭐ **38,977** | 🔤 **TypeScript** | 📅 **2026-11-22**
 
 👨🏻‍💻👩🏻‍💻 Use Ant Design like a Pro!
 
@@ -1282,7 +1282,7 @@ VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice clo
 
 ### 5. [claude-video](https://github.com/bradautomates/claude-video)
 
-⭐ **21,403** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **21,491** | 🔤 **Python** | 📅 **2026-11-22**
 
 Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.
 
@@ -1290,7 +1290,7 @@ Give Claude the ability to watch any video. /watch downloads, extracts frames, t
 
 ### 6. [garden-skills](https://github.com/ConardLi/garden-skills)
 
-⭐ **15,567** | 🔤 **JavaScript** | 📅 **2026-11-21**
+⭐ **15,618** | 🔤 **JavaScript** | 📅 **2026-11-22**
 
 ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.
 
@@ -1302,7 +1302,7 @@ ConardLi's open-source Skills collection, featuring web design, knowledge retrie
 
 ### 1. [firecrawl](https://github.com/firecrawl/firecrawl)
 
-⭐ **205,413** | 🔤 **TypeScript** | 📅 **2026-11-21**
+⭐ **206,307** | 🔤 **TypeScript** | 📅 **2026-11-22**
 
 Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.
 
@@ -1312,7 +1312,7 @@ Knowledge infrastructure to make your agents smarter. Search, scrape and access 
 
 ### 2. [Scrapling](https://github.com/D4Vinci/Scrapling)
 
-⭐ **104,690** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **104,854** | 🔤 **Python** | 📅 **2026-11-22**
 
 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev
 
@@ -1322,7 +1322,7 @@ Knowledge infrastructure to make your agents smarter. Search, scrape and access 
 
 ### 3. [MinerU](https://github.com/opendatalab/MinerU)
 
-⭐ **84,074** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **84,108** | 🔤 **Python** | 📅 **2026-11-22**
 
 Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
 
@@ -1332,7 +1332,7 @@ Transforms complex documents like PDFs and Office docs into LLM-ready markdown/J
 
 ### 4. [ppt-master](https://github.com/hugohe3/ppt-master)
 
-⭐ **78,900** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **79,096** | 🔤 **Python** | 📅 **2026-11-22**
 
 AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He
 
@@ -1340,9 +1340,19 @@ AI turns documents or topics into real, native PowerPoint decks—with native sh
 
 ---
 
-### 5. [twenty](https://github.com/twentyhq/twenty)
+### 5. [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)
 
-⭐ **61,271** | 🔤 **TypeScript** | 📅 **2026-11-21**
+⭐ **73,647** | 🔤 **Python** | 📅 **2026-11-22**
+
+LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
+
+**Tags:** `a-stock` `ai-agent` `aigc` `llm` `quant` `quantitative-finance` `quantitative-trading`
+
+---
+
+### 6. [twenty](https://github.com/twentyhq/twenty)
+
+⭐ **61,305** | 🔤 **TypeScript** | 📅 **2026-11-22**
 
 The open alternative to Salesforce, designed for AI.
 
@@ -1350,7 +1360,7 @@ The open alternative to Salesforce, designed for AI.
 
 ---
 
-### 6. [appwrite](https://github.com/appwrite/appwrite)
+### 7. [appwrite](https://github.com/appwrite/appwrite)
 
 ⭐ **58,413** | 🔤 **TypeScript** | 📅 **2026-11-20**
 
@@ -1360,7 +1370,7 @@ The open-source cloud for agents & devs. Including Auth, Databases, Storage, Fun
 
 ---
 
-### 7. [private-gpt](https://github.com/zylon-ai/private-gpt)
+### 8. [private-gpt](https://github.com/zylon-ai/private-gpt)
 
 ⭐ **57,635** | 🔤 **Python** | 📅 **2026-11-08**
 
@@ -1370,9 +1380,9 @@ Complete API layer for private AI applications on local models: RAG, skills, too
 
 ---
 
-### 8. [orm](https://github.com/prisma/orm)
+### 9. [orm](https://github.com/prisma/orm)
 
-⭐ **47,692** | 🔤 **TypeScript** | 📅 **2026-11-21**
+⭐ **47,690** | 🔤 **TypeScript** | 📅 **2026-11-22**
 
 The Prisma ORM: write your application in TypeScript with human-readable queries instead of SQL. Host your database on Prisma Postgres and your app on Prisma Compute.
 
@@ -1380,7 +1390,7 @@ The Prisma ORM: write your application in TypeScript with human-readable queries
 
 ---
 
-### 9. [prisma](https://github.com/prisma/prisma)
+### 10. [prisma](https://github.com/prisma/prisma)
 
 ⭐ **47,569** | 🔤 **TypeScript** | 📅 **2026-08-25**
 
@@ -1390,7 +1400,7 @@ Next-generation ORM for Node.js & TypeScript | PostgreSQL, MySQL, MariaDB, SQL S
 
 ---
 
-### 10. [airflow](https://github.com/apache/airflow)
+### 11. [airflow](https://github.com/apache/airflow)
 
 ⭐ **46,868** | 🔤 **Python** | 📅 **2026-09-16**
 
@@ -1400,7 +1410,7 @@ Apache Airflow - A platform to programmatically author, schedule, and monitor wo
 
 ---
 
-### 11. [agent-browser](https://github.com/vercel-labs/agent-browser)
+### 12. [agent-browser](https://github.com/vercel-labs/agent-browser)
 
 ⭐ **45,157** | 🔤 **Rust** | 📅 **2026-11-02**
 
@@ -1408,7 +1418,7 @@ Browser automation CLI for AI agents
 
 ---
 
-### 12. [polars](https://github.com/pola-rs/polars)
+### 13. [polars](https://github.com/pola-rs/polars)
 
 ⭐ **39,271** | 🔤 **Rust** | 📅 **2026-08-06**
 
@@ -1418,7 +1428,7 @@ Extremely fast Query Engine for DataFrames, written in Rust
 
 ---
 
-### 13. [OpenViking](https://github.com/volcengine/OpenViking)
+### 14. [OpenViking](https://github.com/volcengine/OpenViking)
 
 ⭐ **36,527** | 🔤 **Python** | 📅 **2026-09-11**
 
@@ -1428,7 +1438,7 @@ Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG 
 
 ---
 
-### 14. [cli](https://github.com/googleworkspace/cli)
+### 15. [cli](https://github.com/googleworkspace/cli)
 
 ⭐ **30,412** | 🔤 **Rust** | 📅 **2026-08-17**
 
@@ -1438,17 +1448,17 @@ Google Workspace CLI — one command-line tool for Drive, Gmail, Calendar, Sheet
 
 ---
 
-### 15. [visual-explainer](https://github.com/nicobailon/visual-explainer)
+### 16. [visual-explainer](https://github.com/nicobailon/visual-explainer)
 
-⭐ **11,206** | 🔤 **JavaScript** | 📅 **2026-11-20**
+⭐ **11,217** | 🔤 **JavaScript** | 📅 **2026-11-22**
 
 Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps
 
 ---
 
-### 16. [pinchtab](https://github.com/pinchtab/pinchtab)
+### 17. [pinchtab](https://github.com/pinchtab/pinchtab)
 
-⭐ **10,601** | 🔤 **Go** | 📅 **2026-11-21**
+⭐ **10,602** | 🔤 **Go** | 📅 **2026-11-21**
 
 High-performance browser automation bridge and multi-instance orchestrator with advanced stealth injection and real-time dashboard.
 
@@ -1456,7 +1466,7 @@ High-performance browser automation bridge and multi-instance orchestrator with 
 
 ---
 
-### 17. [ClawTeam](https://github.com/HKUDS/ClawTeam)
+### 18. [ClawTeam](https://github.com/HKUDS/ClawTeam)
 
 ⭐ **5,485** | 🔤 **Python** | 📅 **2026-08-12**
 
@@ -1478,7 +1488,7 @@ Why is this running? Trace any process, port, container, or file back to what st
 
 ### 2. [prowler](https://github.com/prowler-cloud/prowler)
 
-⭐ **15,296** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **15,301** | 🔤 **Python** | 📅 **2026-11-22**
 
 This repo hosts Prowler OSS (CLI and Local Server). Prowler is the world’s most widely used open-source cloud security platform that automates security and compliance across any cloud environment for Humans and AI Agents.
 
@@ -1490,7 +1500,7 @@ This repo hosts Prowler OSS (CLI and Local Server). Prowler is the world’s mos
 
 ### 1. [awesome-python](https://github.com/vinta/awesome-python)
 
-⭐ **336,094** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **336,298** | 🔤 **Python** | 📅 **2026-11-22**
 
 The definitive list that answers "I want to do X in Python, which tool should I use?"
 
@@ -1500,7 +1510,7 @@ The definitive list that answers "I want to do X in Python, which tool should I 
 
 ### 2. [skills](https://github.com/mattpocock/skills)
 
-⭐ **329,067** | 🔤 **Shell** | 📅 **2026-11-21**
+⭐ **329,835** | 🔤 **Shell** | 📅 **2026-11-22**
 
 Skills for Real Engineers. Straight from my .agents directory.
 
@@ -1508,7 +1518,7 @@ Skills for Real Engineers. Straight from my .agents directory.
 
 ### 3. [skills](https://github.com/anthropics/skills)
 
-⭐ **198,113** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **198,540** | 🔤 **Python** | 📅 **2026-11-22**
 
 Public repository for Agent Skills
 
@@ -1518,7 +1528,7 @@ Public repository for Agent Skills
 
 ### 4. [agency-agents](https://github.com/msitarzewski/agency-agents)
 
-⭐ **169,580** | 🔤 **Shell** | 📅 **2026-11-21**
+⭐ **169,684** | 🔤 **Shell** | 📅 **2026-11-22**
 
 A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.
 
@@ -1526,7 +1536,7 @@ A complete AI agency at your fingertips - From frontend wizards to Reddit commun
 
 ### 5. [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
 
-⭐ **145,229** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **145,322** | 🔤 **Python** | 📅 **2026-11-22**
 
 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
 
@@ -1546,7 +1556,7 @@ A complete AI agency at your fingertips - From frontend wizards to Reddit commun
 
 ### 7. [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
 
-⭐ **98,332** | 🔤 **N/A** | 📅 **2026-11-21**
+⭐ **98,365** | 🔤 **N/A** | 📅 **2026-11-22**
 
 A collection of MCP servers.
 
@@ -1556,7 +1566,7 @@ A collection of MCP servers.
 
 ### 8. [worldmonitor](https://github.com/koala73/worldmonitor)
 
-⭐ **91,001** | 🔤 **TypeScript** | 📅 **2026-11-21**
+⭐ **91,020** | 🔤 **TypeScript** | 📅 **2026-11-22**
 
 Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface
 
@@ -1566,7 +1576,7 @@ Real-time global intelligence dashboard. AI-powered news aggregation, geopolitic
 
 ### 9. [hello-agents](https://github.com/datawhalechina/hello-agents)
 
-⭐ **87,524** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **87,582** | 🔤 **Python** | 📅 **2026-11-22**
 
 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程
 
@@ -1576,7 +1586,7 @@ Real-time global intelligence dashboard. AI-powered news aggregation, geopolitic
 
 ### 10. [lobehub](https://github.com/lobehub/lobehub)
 
-⭐ **85,932** | 🔤 **TypeScript** | 📅 **2026-11-21**
+⭐ **85,956** | 🔤 **TypeScript** | 📅 **2026-11-22**
 
 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.
 
@@ -1586,7 +1596,7 @@ Real-time global intelligence dashboard. AI-powered news aggregation, geopolitic
 
 ### 11. [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)
 
-⭐ **79,703** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **79,776** | 🔤 **Python** | 📅 **2026-11-22**
 
 Learn AI Engineering! Learn it. Build it. Ship it for others.
 
@@ -1596,7 +1606,7 @@ Learn AI Engineering! Learn it. Build it. Ship it for others.
 
 ### 12. [nest](https://github.com/nestjs/nest)
 
-⭐ **77,113** | 🔤 **TypeScript** | 📅 **2026-11-21**
+⭐ **77,134** | 🔤 **TypeScript** | 📅 **2026-11-22**
 
 A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀
 
@@ -1616,7 +1626,7 @@ A progressive TypeScript framework for Node.js backends: from a small API in one
 
 ### 14. [mem0](https://github.com/mem0ai/mem0)
 
-⭐ **69,289** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **69,319** | 🔤 **Python** | 📅 **2026-11-22**
 
 The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.
 
@@ -1626,7 +1636,7 @@ The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and
 
 ### 15. [voicebox](https://github.com/jamiepine/voicebox)
 
-⭐ **61,009** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **61,098** | 🔤 **Python** | 📅 **2026-11-22**
 
 The open-source AI voice studio. Clone, dictate, create.
 
@@ -1644,7 +1654,7 @@ Make humans and AI agents work as one team — open-source and self-hostable.
 
 ### 17. [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills)
 
-⭐ **53,896** | 🔤 **N/A** | 📅 **2026-11-21**
+⭐ **53,914** | 🔤 **N/A** | 📅 **2026-11-22**
 
 The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞
 
@@ -1664,7 +1674,7 @@ GitHub’s official command line tool
 
 ### 19. [OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)
 
-⭐ **44,042** | 🔤 **TypeScript** | 📅 **2026-11-21**
+⭐ **44,093** | 🔤 **TypeScript** | 📅 **2026-11-22**
 
 Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click
 
@@ -1672,7 +1682,7 @@ Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learnin
 
 ### 20. [marker](https://github.com/datalab-to/marker)
 
-⭐ **41,004** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **41,011** | 🔤 **Python** | 📅 **2026-11-22**
 
 Convert PDF to markdown + JSON quickly with high accuracy
 
@@ -1682,7 +1692,7 @@ Convert PDF to markdown + JSON quickly with high accuracy
 
 ### 21. [skills](https://github.com/vercel-labs/skills)
 
-⭐ **40,251** | 🔤 **TypeScript** | 📅 **2026-11-21**
+⭐ **40,370** | 🔤 **TypeScript** | 📅 **2026-11-22**
 
 The open agent skills tool - npx skills
 
@@ -1746,7 +1756,7 @@ Tiny, Fast, and Deployable anywhere — automate the mundane, unleash your creat
 
 ### 28. [anatomy](https://github.com/wheresryan22/anatomy)
 
-⭐ **28,431** | 🔤 **JavaScript** | 📅 **2026-11-21**
+⭐ **28,579** | 🔤 **JavaScript** | 📅 **2026-11-22**
 
 An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.
 
@@ -1774,7 +1784,7 @@ Ralph is an autonomous AI agent loop that runs repeatedly until all PRD items ar
 
 ### 31. [pua](https://github.com/tanweai/pua)
 
-⭐ **19,875** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **19,873** | 🔤 **Python** | 📅 **2026-11-21**
 
 你是一个曾经被寄予厚望的 P8 级工程师。Anthropic 当初给你定级的时候，对你的期望是很高的。  一个agent使用的高能动性的skill。  Your AI has been placed on a PIP. 30 days to show improvement. | Lead: Minwei Wang (https://www.minwei.wang · ORCID: 0009-0002-7976-4689 · DOI: 10.5281/zenodo.24156132)
 
@@ -1784,7 +1794,7 @@ Ralph is an autonomous AI agent loop that runs repeatedly until all PRD items ar
 
 ### 32. [Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering)
 
-⭐ **18,386** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **18,394** | 🔤 **Python** | 📅 **2026-11-22**
 
 A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require effective context management.
 
@@ -1802,7 +1812,7 @@ A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件�
 
 ### 34. [MiniMax-H3](https://github.com/MiniMax-AI/MiniMax-H3)
 
-⭐ **12,091** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **12,119** | 🔤 **Python** | 📅 **2026-11-22**
 
 
 
@@ -1810,7 +1820,7 @@ A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件�
 
 ### 35. [lists](https://github.com/jnv/lists)
 
-⭐ **11,674** | 🔤 **N/A** | 📅 **2026-11-20**
+⭐ **11,673** | 🔤 **N/A** | 📅 **2026-11-21**
 
 The definitive list of lists (of lists) curated on GitHub and elsewhere
 
@@ -1820,7 +1830,7 @@ The definitive list of lists (of lists) curated on GitHub and elsewhere
 
 ### 36. [skills](https://github.com/huggingface/skills)
 
-⭐ **11,370** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **11,380** | 🔤 **Python** | 📅 **2026-11-22**
 
 Give your agents the power of the Hugging Face ecosystem
 
@@ -1828,7 +1838,7 @@ Give your agents the power of the Hugging Face ecosystem
 
 ### 37. [scroll-world](https://github.com/oso95/scroll-world)
 
-⭐ **11,090** | 🔤 **JavaScript** | 📅 **2026-11-21**
+⭐ **11,097** | 🔤 **JavaScript** | 📅 **2026-11-22**
 
 A skill that turn any brand into a scrollable 3D world landing page
 
@@ -1836,7 +1846,7 @@ A skill that turn any brand into a scrollable 3D world landing page
 
 ### 38. [html-ppt-skill](https://github.com/lewislulu/html-ppt-skill)
 
-⭐ **9,174** | 🔤 **HTML** | 📅 **2026-11-21**
+⭐ **9,179** | 🔤 **HTML** | 📅 **2026-11-22**
 
 HTML PPT Studio — AgentSkill with 24 themes, 31 layouts, 20+ animations for building professional HTML presentations
 
@@ -1852,7 +1862,7 @@ HTML PPT Studio — AgentSkill with 24 themes, 31 layouts, 20+ animations for bu
 
 ### 40. [seedance-2.0](https://github.com/Emily2040/seedance-2.0)
 
-⭐ **8,263** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **8,269** | 🔤 **Python** | 📅 **2026-11-22**
 
 Comprehensive production pipeline for quad-modal AI filmmaking with Seedance 2.0
 
@@ -1860,7 +1870,7 @@ Comprehensive production pipeline for quad-modal AI filmmaking with Seedance 2.0
 
 ### 41. [ljg-skills](https://github.com/lijigang/ljg-skills)
 
-⭐ **7,752** | 🔤 **TypeScript** | 📅 **2026-11-16**
+⭐ **7,762** | 🔤 **TypeScript** | 📅 **2026-11-22**
 
 
 
@@ -1900,7 +1910,7 @@ A list of popular github projects related to deep learning
 
 ### 1. [DeepTutor](https://github.com/HKUDS/DeepTutor)
 
-⭐ **61,150** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **61,383** | 🔤 **Python** | 📅 **2026-11-22**
 
 DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.
 
@@ -1910,7 +1920,7 @@ DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.
 
 ### 2. [awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing)
 
-⭐ **36,205** | 🔤 **N/A** | 📅 **2026-11-21**
+⭐ **36,223** | 🔤 **N/A** | 📅 **2026-11-22**
 
 Elevate your AI research writing, no more tedious polishing ✨
 
@@ -1918,7 +1928,7 @@ Elevate your AI research writing, no more tedious polishing ✨
 
 ### 3. [gpt-researcher](https://github.com/assafelovic/gpt-researcher)
 
-⭐ **30,805** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **30,820** | 🔤 **Python** | 📅 **2026-11-22**
 
 An autonomous agent that conducts deep research on any data using any LLM providers
 
@@ -1928,7 +1938,7 @@ An autonomous agent that conducts deep research on any data using any LLM provid
 
 ### 4. [al-folio](https://github.com/alshedivat/al-folio)
 
-⭐ **16,364** | 🔤 **HTML** | 📅 **2026-11-21**
+⭐ **16,368** | 🔤 **HTML** | 📅 **2026-11-22**
 
 A beautiful, simple, clean, and responsive Jekyll theme for academics
 
@@ -1938,7 +1948,7 @@ A beautiful, simple, clean, and responsive Jekyll theme for academics
 
 ### 5. [figures4papers](https://github.com/ChenLiu-1996/figures4papers)
 
-⭐ **12,335** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **12,362** | 🔤 **Python** | 📅 **2026-11-22**
 
 My Python scripts to make high-quality figures for publications in top AI conferences and journals.
 
@@ -1956,7 +1966,7 @@ The open source AI research agent.
 
 ### 7. [awesome-prompts](https://github.com/ai-boost/awesome-prompts)
 
-⭐ **9,292** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **9,294** | 🔤 **Python** | 📅 **2026-11-22**
 
 Curated prompts, frameworks and papers for LLMs and agents, with an engineering bias. Prompt engineering, context engineering, agent harnesses, red teaming.
 
@@ -1976,7 +1986,7 @@ Autonomous research system for measurable, computer-executable research.
 
 ### 1. [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)
 
-⭐ **144,852** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **145,000** | 🔤 **Python** | 📅 **2026-11-22**
 
 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
 
@@ -1986,7 +1996,7 @@ Autonomous research system for measurable, computer-executable research.
 
 ### 2. [watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover)
 
-⭐ **27,925** | 🔤 **Python** | 📅 **2026-11-21**
+⭐ **28,065** | 🔤 **Python** | 📅 **2026-11-22**
 
 A privacy-first app that strips AI watermarks from content you own.
 
