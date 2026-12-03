@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-02T18:41:01.781023+00:00",
-  "total": 213,
+  "total": 214,
   "skills": [
     {
       "name": "public-apis",
@@ -5345,6 +5345,32 @@
       "owner": "breaking-brake",
       "archived": false,
       "has_skill_file": false
+    },
+    {
+      "name": "akii-seo-ai-search-optimizer",
+      "full_name": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+      "description": "Claude Code plugin for checking pages, finding broken links and adding structured data.",
+      "url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+      "stars": 80,
+      "language": "Markdown",
+      "updated_at": "2026-12-02T16:02:50Z",
+      "topics": [
+        "aeo",
+        "agent-skills",
+        "ai-seo",
+        "ai-visibility",
+        "claude-code-plugin",
+        "claude-plugin",
+        "claude-seo",
+        "geo",
+        "llms-txt",
+        "schema",
+        "seo"
+      ],
+      "category": "coding",
+      "owner": "akii-technologies-ltd",
+      "archived": false,
+      "has_skill_file": true
     }
   ]
 }
