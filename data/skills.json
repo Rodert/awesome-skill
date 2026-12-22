@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-22T04:29:11.013241+00:00",
-  "total": 222,
+  "total": 223,
   "skills": [
     {
       "name": "public-apis",
@@ -5581,6 +5581,41 @@
       "owner": "breaking-brake",
       "archived": false,
       "has_skill_file": false
+    },
+    {
+      "name": "Orkas-VideoStudio",
+      "full_name": "Orkas-AI/Orkas-VideoStudio",
+      "description": "AI video editor for coding agents: Claude Code, Codex or Cursor edits your footage, makes motion graphics, adds narration and captions, and renders a checked MP4. Open-source alternative to Claude Motion, CapCut and Higgsfield. Also built into the Orkas desktop app.",
+      "url": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+      "stars": 729,
+      "language": "TypeScript",
+      "updated_at": "2026-12-22T03:43:58Z",
+      "topics": [
+        "ai-agents",
+        "ai-video",
+        "ai-video-editor",
+        "capcut-alternative",
+        "claude-code",
+        "claude-code-skill",
+        "claude-motion",
+        "coding-agents",
+        "explainer-video",
+        "ffmpeg",
+        "higgsfield-alternative",
+        "hyperframes",
+        "mcp-server",
+        "motion-graphics",
+        "subtitles",
+        "text-to-video",
+        "video-automation",
+        "video-editing",
+        "video-editor",
+        "video-generation"
+      ],
+      "category": "creative",
+      "owner": "Orkas-AI",
+      "archived": false,
+      "has_skill_file": true
     }
   ]
 }
